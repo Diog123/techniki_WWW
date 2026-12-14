@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zgłoś problem – Opóźnienia tramwajów w Krakowie</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#tresc" class="visually-hidden-focusable">Przejdź do treści</a>
+
+  <header class="naglowek">
+    <div class="container naglowek-wnetrze">
+      <a href="index.html" class="logo">Na czas?</a>
+      <nav aria-label="Menu główne">
+        <ul class="menu">
+          <li><a href="index.html">Odjazdy</a></li>
+          <li><a href="linie.html">Linie</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc" class="container">
+
+    <h1>Zgłoś problem</h1>
+    <p>Tramwaj się spóźnił albo nie przyjechał? Daj znać.</p>
+
+    <div class="row g-4">
+      <section class="col-lg-8" aria-labelledby="formularz-tytul">
+        <h2 id="formularz-tytul" class="visually-hidden">Formularz zgłoszenia</h2>
+        <form class="formularz" action="#">
+          <p class="form-text">Zgłoszenie jest anonimowe, nie podajesz imienia ani e-maila.</p>
+
+          <div class="mb-3">
+            <label for="linia" class="form-label">Linia</label>
+            <select id="linia" name="linia" class="form-select" required>
+              <option value="">Wybierz linię</option>
+              <option>1</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>8</option>
+              <option>13</option>
+              <option>24</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="przystanek" class="form-label">Przystanek</label>
+            <input type="text" id="przystanek" name="przystanek" class="form-control" placeholder="np. Teatr Bagatela" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="opis" class="form-label">Opis problemu</label>
+            <textarea id="opis" name="opis" class="form-control" rows="5" minlength="20" required></textarea>
+            <div class="form-text">Minimum 20 znaków.</div>
+          </div>
+
+          <div class="mb-3 form-check">
+            <input type="checkbox" id="nie-przyjechal" name="nie-przyjechal" class="form-check-input">
+            <label for="nie-przyjechal" class="form-check-label">Tramwaj w ogóle nie przyjechał</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Wyślij zgłoszenie</button>
+        </form>
+      </section>
+
+      <aside class="col-lg-4">
+        <div class="card ramka-info">
+          <div class="card-body">
+            <h2 class="card-title">Jak liczymy opóźnienie?</h2>
+            <p>Porównujemy planową godzinę odjazdu z prognozą.</p>
+            <ul>
+              <li><strong>Na czas</strong> – do 1 minuty</li>
+              <li><strong>Małe opóźnienie</strong> – od 2 do 5 minut</li>
+              <li><strong>Duże opóźnienie</strong> – ponad 5 minut</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <p>Projekt na zajęcia Techniki WWW · Diogenis Chatzinikolaou, 2026</p>
+      <p>Dane na stronie są przykładowe. To nie jest serwis MPK ani ZTP Kraków.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

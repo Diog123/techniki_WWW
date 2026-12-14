@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linie – Opóźnienia tramwajów w Krakowie</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#tresc" class="visually-hidden-focusable">Przejdź do treści</a>
+
+  <header class="naglowek">
+    <div class="container naglowek-wnetrze">
+      <a href="index.html" class="logo">Na czas?</a>
+      <nav aria-label="Menu główne">
+        <ul class="menu">
+          <li><a href="index.html">Odjazdy</a></li>
+          <li><a href="linie.html" aria-current="page">Linie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc" class="container">
+
+    <h1>Linie tramwajowe</h1>
+    <p class="info-dane">Średnie opóźnienia z dzisiejszego dnia. Dane przykładowe.</p>
+
+    <section aria-labelledby="linie-tytul">
+      <h2 id="linie-tytul">Wybrane linie</h2>
+      <div class="linie-siatka">
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">1</span> Salwator – Wzgórza Krzesławickie</h3>
+            <p>Średnie opóźnienie: <span class="status male">3,1 min</span></p>
+          </div>
+        </article>
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">3</span> Krowodrza Górka P+R – Nowy Bieżanów P+R</h3>
+            <p>Średnie opóźnienie: <span class="status na-czas">0,8 min</span></p>
+          </div>
+        </article>
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">4</span> Bronowice Małe – Wzgórza Krzesławickie</h3>
+            <p>Średnie opóźnienie: <span class="status duze">6,2 min</span></p>
+          </div>
+        </article>
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">5</span> Górka Narodowa P+R – Wzgórza Krzesławickie</h3>
+            <p>Średnie opóźnienie: <span class="status male">2,4 min</span></p>
+          </div>
+        </article>
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">8</span> Bronowice Małe – Borek Fałęcki</h3>
+            <p>Średnie opóźnienie: <span class="status duze">5,7 min</span></p>
+          </div>
+        </article>
+
+        <article class="card kafelek">
+          <div class="card-body">
+            <h3><span class="linia">13</span> Salwator – Nowy Bieżanów P+R</h3>
+            <p>Średnie opóźnienie: <span class="status na-czas">1,0 min</span></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <p>Projekt na zajęcia Techniki WWW · Diogenis Chatzinikolaou, 2026</p>
+      <p>Dane na stronie są przykładowe. To nie jest serwis MPK ani ZTP Kraków.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
