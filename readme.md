@@ -1,7 +1,5 @@
 # Na czas? – opóźnienia tramwajów w Krakowie
 
-Projekt indywidualny na zajęcia Techniki WWW.
-
 Statyczna strona pokazująca przykładowe opóźnienia krakowskich tramwajów. Działa bez JavaScriptu i bez backendu: wszystko jest zrobione w HTML, CSS i Bootstrapie.
 
 ## Podstrony
