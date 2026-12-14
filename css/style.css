@@ -193,6 +193,29 @@ h2 ~ .przystanek { margin-top: 30px; }
   to { left: 100%; }
 }
 
+/* PRZYCISK "WESPRZYJ MNIE" W NAGŁÓWKU */
+.naglowek .wesprzyj-link {
+  background: #ffe58a;
+  color: var(--niebieski);
+  padding: 6px 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.naglowek .wesprzyj-link:hover { background: white; color: var(--niebieski); }
+
+/* STRONA WSPARCIA */
+.wsparcie { max-width: 500px; margin: 0 auto; text-align: center; }
+.ikona-kasy { color: var(--niebieski); }
+.wsparcie fieldset { margin: 20px 0; }
+.wsparcie legend { font-size: 18px; font-weight: bold; }
+.kwoty { display: flex; justify-content: center; gap: 10px; }
+.metody { display: inline-block; text-align: left; }
+
+/* przyciski kwot: obrys, a po wybraniu pełny kolor */
+.btn-outline-primary { color: var(--niebieski); border-color: var(--niebieski); }
+.btn-outline-primary:hover,
+.btn-check:checked + .btn-outline-primary { background: var(--niebieski); border-color: var(--niebieski); color: white; }
+
 /* bez animacji dla osób, które je wyłączyły w systemie */
 @media (prefers-reduced-motion: reduce) {
   a, .kafelek { transition: none; }

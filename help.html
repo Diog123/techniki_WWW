@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wesprzyj mnie – Opóźnienia tramwajów w Krakowie</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#tresc" class="visually-hidden-focusable">Przejdź do treści</a>
+
+  <header class="naglowek">
+    <div class="container naglowek-wnetrze">
+      <a href="index.html" class="logo">Na czas?</a>
+      <nav aria-label="Menu główne">
+        <ul class="menu">
+          <li><a href="index.html">Odjazdy</a></li>
+          <li><a href="linie.html">Linie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <a href="help.html" class="wesprzyj-link" aria-current="page">Wesprzyj mnie</a>
+    </div>
+    <div class="tory" aria-hidden="true" title="Najedź myszką, żeby zatrzymać tramwaj">
+      <div class="tramwaj">
+        <div class="wagon"></div>
+        <div class="wagon"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="tresc" class="container">
+    <section class="wsparcie">
+
+      <svg class="ikona-kasy" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M6 9v6M18 9v6"></path>
+      </svg>
+
+      <h1>Wesprzyj projekt</h1>
+      <p>Podoba ci się strona ?!</p>
+
+      <form action="#">
+        <fieldset>
+          <legend>Wybierz kwotę</legend>
+          <div class="kwoty">
+            <input type="radio" class="btn-check" name="kwota" id="k100" value="100" required>
+            <label class="btn btn-outline-primary" for="k100">100 zł</label>
+
+            <input type="radio" class="btn-check" name="kwota" id="k200" value="200">
+            <label class="btn btn-outline-primary" for="k200">200 zł</label>
+
+            <input type="radio" class="btn-check" name="kwota" id="k500" value="500">
+            <label class="btn btn-outline-primary" for="k500">500 zł</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Sposób płatności</legend>
+          <div class="metody">
+            <div class="form-check">
+              <input type="radio" class="form-check-input" name="metoda" id="blik" value="blik" required>
+              <label class="form-check-label" for="blik">BLIK</label>
+            </div>
+            <div class="form-check">
+              <input type="radio" class="form-check-input" name="metoda" id="karta" value="karta">
+              <label class="form-check-label" for="karta">Karta płatnicza</label>
+            </div>
+            <div class="form-check">
+              <input type="radio" class="form-check-input" name="metoda" id="przelew" value="przelew">
+              <label class="form-check-label" for="przelew">Przelew tradycyjny</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Przejdź do płatności</button>
+        <p class="info-dane">Wersja demonstracyjna – płatności nie są realizowane.</p>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <p>Projekt na zajęcia Techniki WWW · Diogenis Chatzinikolaou, 2026</p>
+      <p>Dane na stronie są przykładowe. To nie jest serwis MPK ani ZTP Kraków.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
