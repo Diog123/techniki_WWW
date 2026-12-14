@@ -1,0 +1,87 @@
+/* KOLORY */
+:root {
+  --niebieski: #1f4e9c;
+  --ramka: #999999;
+}
+
+body {
+  font-family: Verdana, Tahoma, sans-serif;
+  color: #222222;
+  background: #e9e9e9;
+}
+
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+h2 { border-bottom: 1px solid var(--ramka); }
+h1 + p { font-style: italic; }   /* akapit zaraz po h1 */
+
+a { color: #0645ad; transition: color 0.3s; }
+a:hover { color: #cc0000; }
+a:focus-visible { outline: 2px dotted currentColor; }   /* ramka przy klawiszu Tab */
+
+/* NAGŁÓWEK I MENU (flexbox) */
+.naglowek { background: var(--niebieski); color: white; }
+
+.naglowek-wnetrze {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px;
+}
+
+.naglowek a { color: inherit; }
+.naglowek a:hover { color: #ffe58a; }
+
+.logo { font-family: Georgia, serif; font-size: 28px; font-weight: bold; text-decoration: none; }
+
+.menu { display: flex; list-style: none; margin: 0; padding: 0; }
+.menu > li + li::before { content: "|"; margin: 0 10px; }   /* kreska między linkami */
+.menu a[aria-current="page"] { font-weight: bold; }
+
+/* TREŚĆ W BIAŁYM PUDEŁKU */
+main.container {
+  background: white;
+  border: 1px solid var(--ramka);
+  padding: 20px;
+  margin: 20px auto;
+}
+
+/* ZDJĘCIE OBOK TEKSTU (flexbox) */
+.powitanie { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.powitanie > * { flex: 1 1 300px; min-width: 0; }
+.powitanie-zdjecie { max-width: 100%; border: 1px solid var(--ramka); padding: 4px; }
+
+/* PRZYSTANKI W JEDNYM RZĘDZIE */
+.przystanki { display: flex; flex-wrap: wrap; gap: 15px; list-style: none; padding: 0; }
+
+/* TABELE jak stary rozkład jazdy */
+.table th, .table td { border: 1px solid var(--ramka); }
+.table th { background: #dde4f0; }
+
+.linia { background: var(--niebieski); color: white; font-weight: bold; padding: 2px 6px; }
+
+.status { font-weight: bold; }
+.status.na-czas { color: #1a7a1a; }
+.status.male { color: #a35200; }
+.status.duze { color: #cc0000; }
+.status.duze::after { content: " !"; }   /* wykrzyknik po dużym opóźnieniu */
+
+/* LINIE (grid) */
+.linie-siatka { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.kafelek { border: 1px solid var(--ramka); transition: background 0.3s; }
+.kafelek:hover { background: #fff8dc; }
+
+.btn, .card, .alert, .form-control, .form-select { border-radius: 0; }
+.btn-primary { background: var(--niebieski); border-color: var(--niebieski); }
+.btn-primary:hover { background: #13346b; border-color: #13346b; }
+
+/* DROBNY TEKST I STOPKA */
+.info-dane, .stopka { font-size: 13px; color: #555555; }
+.stopka { text-align: center; }
+
+/* TELEFON */
+@media (max-width: 576px) {
+  .naglowek-wnetrze { flex-direction: column; }
+  .linie-siatka { grid-template-columns: 1fr; }
+  .kolumna-planowo { display: none; }
+}
