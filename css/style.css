@@ -79,6 +79,126 @@ main.container {
 .info-dane, .stopka { font-size: 13px; color: #555555; }
 .stopka { text-align: center; }
 
+/* sekcje przystanków po nagłówku h2 (rodzeństwo ~) */
+h2 ~ .przystanek { margin-top: 30px; }
+
+/* co drugi wiersz tabeli szary */
+.table tbody tr:nth-child(even) td { background: #f5f5f5; }
+
+/* przycisk "wciska się" przy kliknięciu */
+.btn:active { transform: translateY(1px); }
+
+/* rozwijane pytania (details) */
+.faq { border: 1px solid var(--ramka); padding: 10px; margin-top: 15px; background: white; }
+.faq > summary { cursor: pointer; font-weight: bold; }
+.faq[open] { background: #fff8dc; }
+
+/* JADĄCY TRAMWAJ */
+.tory { position: relative; height: 40px; overflow: hidden; }
+
+/* przewód nad torami */
+.tory::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3px;
+  height: 1px;
+  background: #c9d3e3;
+}
+
+/* szyna */
+.tory::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 5px;
+  height: 2px;
+  background: #c9d3e3;
+}
+
+/* cały tramwaj: dwa wagony obok siebie (flexbox) */
+.tramwaj {
+  position: absolute;
+  bottom: 9px;
+  display: flex;
+  gap: 6px;
+  animation: jazda 12s linear infinite;
+}
+
+/* pantograf na dachu */
+.tramwaj::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 22px;
+  width: 22px;
+  height: 8px;
+  border: 2px solid #c9d3e3;
+  border-bottom: none;
+}
+
+/* łącznik między wagonami */
+.tramwaj::after {
+  content: "";
+  position: absolute;
+  left: 70px;
+  bottom: 6px;
+  width: 6px;
+  height: 4px;
+  background: #333333;
+}
+
+/* jeden wagon */
+.wagon {
+  position: relative;
+  width: 70px;
+  height: 18px;
+  background: #ffe58a;
+  border-radius: 3px;
+}
+
+/* zaokrąglone oba końce tramwaju */
+.wagon:first-child { border-radius: 12px 3px 3px 3px; }
+.wagon:last-child { border-radius: 3px 12px 3px 3px; }
+
+/* okna */
+.wagon::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 8px;
+  right: 8px;
+  height: 6px;
+  background: repeating-linear-gradient(90deg, var(--niebieski) 0 10px, transparent 10px 14px);
+}
+
+/* koła: jedno kółko + kopia z cienia */
+.wagon::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #333333;
+  box-shadow: 46px 0 #333333;
+}
+
+/* jazda od lewej do prawej krawędzi */
+@keyframes jazda {
+  from { left: -160px; }
+  to { left: 100%; }
+}
+
+/* bez animacji dla osób, które je wyłączyły w systemie */
+@media (prefers-reduced-motion: reduce) {
+  a, .kafelek { transition: none; }
+  .tramwaj { animation: none; left: 20px; }
+}
+
 /* TELEFON */
 @media (max-width: 576px) {
   .naglowek-wnetrze { flex-direction: column; }
