@@ -24,7 +24,7 @@
       </nav>
       <a href="help.html" class="wesprzyj-link">Wesprzyj mnie</a>
     </div>
-    <div class="tory" aria-hidden="true">
+    <div class="tory" aria-hidden="true" title="Najedź myszką, żeby zatrzymać tramwaj">
       <div class="tramwaj">
         <div class="wagon"></div>
         <div class="wagon"></div>
@@ -40,7 +40,7 @@
         <p>Sprawdź najbliższe odjazdy z wybranych przystanków i zobacz, które tramwaje się spóźniają.</p>
         <a href="#odjazdy" class="btn btn-primary">Zobacz odjazdy</a>
       </div>
-      <img src="img/tramwaj_1.png" alt="Szybkie krakowskie tramwaje" class="powitanie-zdjecie">
+      <img src="img/tramwaj_1.png" alt="Szybkie krakowskie tramwaje (zabytkowy tramwaj linii 0)" class="powitanie-zdjecie">
     </section>
 
     <div class="alert alert-warning" role="alert">
@@ -48,7 +48,7 @@
     </div>
 
     <section id="odjazdy">
-    <h2>Najbliższe odjazdy</h2>
+      <h2>Najbliższe odjazdy</h2>
       <p class="info-dane">Dane przykładowe, stan na 13:40.</p>
 
       <form class="wyszukiwarka" role="search" action="#">
@@ -68,6 +68,7 @@
         </ul>
       </nav>
 
+      <!-- PLAC WSZYSTKICH ŚWIĘTYCH -->
       <section id="plac-wszystkich-swietych" class="przystanek">
         <h3>Plac Wszystkich Świętych</h3>
         <table class="table">
@@ -105,8 +106,48 @@
             </tr>
           </tbody>
         </table>
+
+        <details class="kolejne">
+          <summary>Pokaż kolejne odjazdy</summary>
+          <table class="table">
+            <caption>Kolejne odjazdy z przystanku Plac Wszystkich Świętych</caption>
+            <thead>
+              <tr>
+                <th scope="col">Linia</th>
+                <th scope="col">Kierunek</th>
+                <th scope="col" class="kolumna-planowo">Planowo</th>
+                <th scope="col">Prognoza</th>
+                <th scope="col">Opóźnienie</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="linia">6</span></td>
+                <td>Salwator</td>
+                <td class="kolumna-planowo">13:55</td>
+                <td>13:55</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">8</span></td>
+                <td>Bronowice Małe</td>
+                <td class="kolumna-planowo">13:57</td>
+                <td>13:57</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">13</span></td>
+                <td>Salwator</td>
+                <td class="kolumna-planowo">14:00</td>
+                <td>14:00</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
       </section>
 
+      <!-- TEATR BAGATELA -->
       <section id="teatr-bagatela" class="przystanek">
         <h3>Teatr Bagatela</h3>
         <table class="table">
@@ -144,8 +185,48 @@
             </tr>
           </tbody>
         </table>
+
+        <details class="kolejne">
+          <summary>Pokaż kolejne odjazdy</summary>
+          <table class="table">
+            <caption>Kolejne odjazdy z przystanku Teatr Bagatela</caption>
+            <thead>
+              <tr>
+                <th scope="col">Linia</th>
+                <th scope="col">Kierunek</th>
+                <th scope="col" class="kolumna-planowo">Planowo</th>
+                <th scope="col">Prognoza</th>
+                <th scope="col">Opóźnienie</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="linia">4</span></td>
+                <td>Wzgórza Krzesławickie</td>
+                <td class="kolumna-planowo">13:56</td>
+                <td>13:56</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">24</span></td>
+                <td>Bronowice Małe</td>
+                <td class="kolumna-planowo">13:58</td>
+                <td>13:58</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">8</span></td>
+                <td>Borek Fałęcki</td>
+                <td class="kolumna-planowo">14:03</td>
+                <td>14:03</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
       </section>
 
+      <!-- RONDO MOGILSKIE -->
       <section id="rondo-mogilskie" class="przystanek">
         <h3>Rondo Mogilskie</h3>
         <table class="table">
@@ -183,8 +264,48 @@
             </tr>
           </tbody>
         </table>
+
+        <details class="kolejne">
+          <summary>Pokaż kolejne odjazdy</summary>
+          <table class="table">
+            <caption>Kolejne odjazdy z przystanku Rondo Mogilskie</caption>
+            <thead>
+              <tr>
+                <th scope="col">Linia</th>
+                <th scope="col">Kierunek</th>
+                <th scope="col" class="kolumna-planowo">Planowo</th>
+                <th scope="col">Prognoza</th>
+                <th scope="col">Opóźnienie</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="linia">1</span></td>
+                <td>Wzgórza Krzesławickie</td>
+                <td class="kolumna-planowo">13:56</td>
+                <td>13:56</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">5</span></td>
+                <td>Wzgórza Krzesławickie</td>
+                <td class="kolumna-planowo">13:58</td>
+                <td>13:58</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+              <tr>
+                <td><span class="linia">4</span></td>
+                <td>Bronowice Małe</td>
+                <td class="kolumna-planowo">14:01</td>
+                <td>14:01</td>
+                <td><span class="status planowy">wg rozkładu</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
       </section>
     </section>
+
     <section class="wkrotce" aria-labelledby="wkrotce-tytul">
       <h2 id="wkrotce-tytul">Wkrótce</h2>
       <ul>
@@ -192,6 +313,7 @@
         <li><strong>Tramwaje w Warszawie</strong> – start <time datetime="2027-06-01">1 czerwca 2027</time></li>
       </ul>
     </section>
+
   </main>
 
   <footer class="stopka">
